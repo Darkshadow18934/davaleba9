@@ -1,0 +1,52 @@
+*{
+    margin: 0%;
+    padding: 0%
+    
+}
+body{
+    background-color:rgb(31, 31, 160);
+    color: white;
+    
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+.nav-links{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.nav-links a{
+    color: white;
+}
+.container{display: flex;
+padding: 100px 50px;
+align-items: center;}
+.text-side{flex: 1;}
+.image-side{flex: 1;
+    background-color: lightblue;
+    height: 400px;
+    border-radius: 8px;
+}
+.login-btn {
+    background-color: #FFE492;
+    color: #043873;       
+    padding: 10px 25px;   
+    border-radius: 6px;   
+    border: none;
+    font-weight: bold;
+    cursor: pointer;}
+
+
+ .try-btn {
+    background-color: #4F9CF9;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 6px;
+    border: none;
+    margin-top: 20px;     
+    cursor: pointer;
+}
